@@ -1,0 +1,17 @@
+# Node.js
+node_modules/
+
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+*.iml
+
+# IDEs
+.idea/
+.vscode/
+
+# Qodo
+.qodo/

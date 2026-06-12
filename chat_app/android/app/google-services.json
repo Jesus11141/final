@@ -1,0 +1,38 @@
+{
+  "project_info": {
+    "project_number": "560996842856",
+    "project_id": "mensaje-244e7",
+    "storage_bucket": "mensaje-244e7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:560996842856:android:1536a9e30215dd204b6add",
+        "android_client_info": {
+          "package_name": "com.example.chat_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "560996842856-6aokrbadahlc5oaear2dni6l23sp3n4k.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.chat_app",
+            "certificate_hash": "34dc6ecd06790395b90cfdd7ec136db54b7bf625"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXGHuWbZohIwSNM0FXAjIueG9plv_fBK4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
